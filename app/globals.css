@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0b1633;
+  --yellow: #ffd84d;
+  --cream: #f7f4ec;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--cream); color: var(--navy); font-family: Inter, "Avenir Next", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--yellow); color: var(--navy); }
+a, button { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+img { user-select: none; }
+
+@layer components {
+  .eyebrow { @apply text-[10px] font-bold uppercase tracking-[0.2em]; }
+  .section-title { @apply max-w-4xl text-[clamp(2.35rem,4.7vw,4.6rem)] font-extrabold leading-[1.02] tracking-[-0.06em]; }
+  .nav-link { @apply relative whitespace-nowrap py-3 text-[11px] font-bold text-navy/55 transition hover:text-navy; }
+  .nav-link::after { content: ""; @apply absolute bottom-1 left-0 h-[2px] w-0 rounded-full bg-yellow transition-all duration-300; }
+  .nav-link:hover::after { @apply w-full; }
+  .button-primary { @apply inline-flex min-h-14 items-center justify-center gap-4 rounded-full bg-navy px-7 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-ink hover:shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/20; }
+  .button-secondary { @apply inline-flex min-h-14 items-center justify-center gap-3 rounded-full border border-navy/15 bg-white/50 px-6 text-sm font-bold text-navy backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-navy/30 hover:bg-white focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/10; }
+}
+
+::-webkit-scrollbar { width: 10px; height: 8px; }
+::-webkit-scrollbar-track { background: #f1eee7; }
+::-webkit-scrollbar-thumb { background: #a8abb4; border: 3px solid #f1eee7; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #0b1633; }
+
+@media (max-width: 640px) {
+  html { scroll-padding-top: 76px; }
+  .section-title { letter-spacing: -0.05em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
