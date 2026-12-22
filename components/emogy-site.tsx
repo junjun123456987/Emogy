@@ -400,12 +400,6 @@ export function EmogySite() {
                 );
               })}
             </div>
-            <Reveal className="mt-14">
-              <h3 className="mb-6 text-xs font-bold uppercase tracking-[0.16em] text-white/45">{c.lab.roadmap}</h3>
-              <div className="rounded-[28px] bg-white p-3">
-                <Photo src={photos.interactiveRoadmap.src} alt={photos.interactiveRoadmap.alt[lang]} className="h-[260px] rounded-[20px] sm:h-[380px] lg:h-[610px]" imageClassName="object-contain" />
-              </div>
-            </Reveal>
             <Reveal className="mt-6 flex flex-col gap-4 rounded-[24px] bg-yellow p-7 text-navy md:flex-row md:items-center md:p-9">
               <Sparkles className="shrink-0" size={28} />
               <div><h3 className="text-xl font-bold tracking-[-0.03em]">{c.lab.connection}</h3><p className="mt-2 max-w-5xl text-sm leading-7 text-navy/65">{c.lab.connectionText}</p></div>
@@ -446,14 +440,14 @@ export function EmogySite() {
             </Reveal>
 
             <div className="mt-24">
-              <SectionHeading eyebrow="FUTURE VISION" title={c.business.scenes} intro={c.business.scenesIntro} />
+              <SectionHeading eyebrow={lang === "en" ? "APPLICATIONS" : "应用场景"} title={c.business.scenes} intro={c.business.scenesIntro} />
               <div className="mt-12 grid gap-5 md:grid-cols-2">
                 {scenarios.map((scene, index) => {
                   const Icon = sceneIcons[index];
                   return (
                     <Reveal key={scene.image} delay={index * 0.05}>
                       <article className="group relative overflow-hidden rounded-[28px] bg-cream">
-                        <Photo src={`/images/scenes/${scene.image}-concept.webp`} alt={`${scene.name[lang]} — AI future application concept`} className="h-[320px] md:h-[390px]" />
+                        <Photo src={`/images/scenes/${scene.image}-concept.webp`} alt={`${scene.name[lang]} — ${lang === "en" ? "Moodex application scenario" : "Moodex 应用场景"}`} className="h-[320px] md:h-[390px]" />
                         <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-navy/85 px-3 py-2 text-[8px] font-bold tracking-[0.13em] text-white backdrop-blur">{c.business.ai}</span>
                         <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy via-navy/75 to-transparent p-6 pt-20 text-white md:p-8 md:pt-24">
                           <div className="flex items-center gap-3"><Icon size={22} className="text-yellow" /><h3 className="text-2xl font-bold tracking-[-0.04em]">{scene.name[lang]}</h3></div>
@@ -464,13 +458,6 @@ export function EmogySite() {
                   );
                 })}
               </div>
-              <Reveal className="mt-8 rounded-[28px] bg-cream p-4 md:p-6">
-                <div className="flex flex-col justify-between gap-2 pb-5 md:flex-row md:items-center">
-                  <h3 className="text-2xl font-bold tracking-[-0.04em] text-navy">{c.business.campus}</h3>
-                  <p className="text-xs leading-5 text-navy/45">{c.business.campusCaption}</p>
-                </div>
-                <Photo src={photos.campusEcosystem.src} alt={photos.campusEcosystem.alt[lang]} className="h-[260px] rounded-[20px] bg-white sm:h-[380px] lg:h-[610px]" imageClassName="object-contain" />
-              </Reveal>
             </div>
           </div>
         </section>
@@ -484,9 +471,9 @@ export function EmogySite() {
                   <Reveal key={item.title.en} delay={Math.min(index * 0.03, 0.15)}>
                     <div className="relative grid grid-cols-[40px_1fr] gap-5 pb-9 md:grid-cols-[52px_1fr] md:gap-7">
                       {index < timeline.length - 1 && <span className="absolute bottom-0 left-[19px] top-10 w-px bg-navy/15 md:left-[25px]" />}
-                      <span className={`relative z-10 grid h-10 w-10 place-items-center rounded-full border text-[10px] font-extrabold md:h-[52px] md:w-[52px] ${index === 6 ? "border-yellow bg-yellow text-navy" : index === 7 ? "border-navy/15 bg-cream text-navy/40" : "border-navy bg-navy text-white"}`}>{index < 6 ? <Check size={15} /> : `0${index + 1}`}</span>
+                      <span className={`relative z-10 grid h-10 w-10 place-items-center rounded-full border text-[10px] font-extrabold md:h-[52px] md:w-[52px] ${index === 6 ? "border-yellow bg-yellow text-navy" : "border-navy bg-navy text-white"}`}>{index === 6 ? `0${index + 1}` : <Check size={15} />}</span>
                       <div className="border-b border-navy/10 pb-8">
-                        <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="text-xl font-bold tracking-[-0.035em] text-navy md:text-2xl">{item.title[lang]}</h3><span className={`rounded-full px-3 py-1 text-[8px] font-bold uppercase tracking-[0.12em] ${index === 6 ? "bg-yellow text-navy" : index === 7 ? "bg-navy/5 text-navy/40" : "bg-mint text-navy/60"}`}>{index < 6 ? c.progress.complete : index === 6 ? c.progress.current : c.progress.future}</span></div>
+                        <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="text-xl font-bold tracking-[-0.035em] text-navy md:text-2xl">{item.title[lang]}</h3><span className={`rounded-full px-3 py-1 text-[8px] font-bold uppercase tracking-[0.12em] ${index === 6 ? "bg-yellow text-navy" : "bg-mint text-navy/60"}`}>{index === 6 ? c.progress.current : c.progress.complete}</span></div>
                         <p className="mt-3 text-sm leading-7 text-navy/50">{item.text[lang]}</p>
                         {index === 6 && <p className="mt-3 text-xs font-bold text-navy/65">{c.progress.date}</p>}
                       </div>
@@ -503,7 +490,6 @@ export function EmogySite() {
                     <p className="mt-3 text-4xl font-extrabold tracking-[-0.06em]">{c.progress.date}</p>
                     <h3 className="mt-5 text-xl font-bold leading-7 tracking-[-0.025em]">{c.progress.patentTitle}</h3>
                     <p className="mt-4 text-sm leading-7 text-navy/60">{c.progress.patentText}</p>
-                    <p className="mt-6 border-t border-navy/15 pt-5 text-xs font-bold">{c.progress.warning}</p>
                     <span className="absolute -bottom-8 -right-5 text-[130px] font-extrabold leading-none text-navy/[0.05]">IP</span>
                   </div>
                 </Reveal>

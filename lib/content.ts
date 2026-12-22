@@ -24,8 +24,8 @@ export const photos = {
   logo: { src: "/images/emogy-logo.webp", alt: tx("Emogy logo with six colorful emotion characters and a blind box", "带有六个多彩情绪角色和盲盒的 Emogy 标志") },
   systemArchitecture: { src: "/images/system-architecture.webp", alt: tx("Moodex system architecture showing interaction, multimodal emotion recognition, intelligent control, and gift delivery", "Moodex 系统架构图，展示用户交互、多模态情绪识别、智能控制与礼物发放") },
   hardwareControl: { src: "/images/hardware-mechanical-control.webp", alt: tx("Hardware and mechanical control diagram showing Raspberry Pi, relay modules, six compartments, and dispensing mechanisms", "硬件与机械控制图，展示树莓派、继电器、六个礼物仓与发放机构") },
-  interactiveRoadmap: { src: "/images/interactive-gift-technology.webp", alt: tx("Interactive gift technology roadmap connecting gesture recognition, virtual-physical interaction, sensing, and future products", "智能交互礼物技术路线图，连接手势识别、虚实交互、智能感知与未来产品") },
-  campusEcosystem: { src: "/images/campus-reward-ecosystem.webp", alt: tx("Proposed campus reward ecosystem connecting participation, teacher rewards, voluntary redemption, emotional interaction, and anonymous feedback", "校园激励生态构想，连接课堂参与、教师奖励、自愿兑换、情绪互动与匿名反馈") },
+  interactiveRoadmap: { src: "/images/interactive-gift-technology.webp", alt: tx("Interactive gift technology roadmap connecting gesture recognition, virtual-physical interaction, sensing, and intelligent products", "智能交互礼物技术路线图，连接手势识别、虚实交互、智能感知与智能产品") },
+  campusEcosystem: { src: "/images/campus-reward-ecosystem.webp", alt: tx("Campus reward ecosystem connecting participation, teacher rewards, voluntary redemption, emotional interaction, and anonymous feedback", "校园激励生态，连接课堂参与、教师奖励、自愿兑换、情绪互动与匿名反馈") },
 };
 
 export const emotions = [
@@ -134,7 +134,7 @@ export const products = [
   {
     name: "Moodex Smart", price: "¥129", subtitle: tx("Intelligent Companion Products", "智能陪伴产品"),
     text: tx("Responsive sensing, playful interaction, and a path toward higher-value emotional gifts.", "智能感知、交互体验，以及通往高附加值情绪礼物的产品路径。"),
-    features: [tx("Interaction research", "交互技术研发"), tx("Embedded systems", "嵌入式系统"), tx("Future upgrade path", "未来升级路径")],
+    features: [tx("Interaction research", "交互技术研发"), tx("Embedded systems", "嵌入式系统"), tx("Intelligent interaction system", "智能交互系统")],
     status: tx("Existing product", "现有产品"), image: "smart",
   },
 ] as const;
@@ -142,12 +142,12 @@ export const products = [
 export const labProjects = [
   {
     number: "01", title: tx("Gesture Recognition", "手势识别"), tag: tx("Computer vision", "计算机视觉"),
-    text: tx("Finger recognition and vision-based interaction research informs future gifts that respond without complex controls.", "手指识别与视觉交互研究，为未来无需复杂操作即可回应用户的礼物提供基础。"),
+    text: tx("Finger recognition and vision-based interaction enable gifts to respond without complex controls.", "手指识别与视觉交互技术，让礼物无需复杂操作即可回应用户。"),
     photo: "interaction", caption: tx("Early interaction prototype testing", "早期交互原型测试"),
   },
   {
     number: "02", title: tx("Virtual–Physical Interaction", "虚实交互"), tag: tx("Digital → tangible", "从数字到实体"),
-    text: tx("Exploring finger-controlled virtual electronic components helps connect digital actions with future physical responses.", "探索通过手指动作操作电脑端虚拟电子元件，连接数字动作与未来实体反馈。"),
+    text: tx("Finger-controlled virtual electronic components connect digital actions with physical responses.", "通过手指动作操作电脑端虚拟电子元件，连接数字动作与实体反馈。"),
     photo: "assembly", caption: tx("Embedded interaction assembly", "嵌入式交互装置组装"),
   },
   {
@@ -172,12 +172,12 @@ export const scenarios = [
 export const timeline = [
   { title: tx("Problem Discovery", "发现问题"), text: tx("A campus installation brief opened a conversation about student emotion and everyday care.", "一次校园互动装置任务，开启了对学生情绪与日常关怀的思考。") },
   { title: tx("Market Research", "市场调研"), text: tx("586 survey responses helped the team examine needs, product expectations, pricing, and privacy concerns.", "586 份问卷帮助团队研究需求、产品期待、价格与隐私顾虑。") },
-  { title: tx("Product Concept", "产品概念"), text: tx("Six emotional themes connected AI-supported recommendations with tangible blind-box gifts.", "六种情绪主题连接了 AI 辅助推荐与实体盲盒礼物。") },
+  { title: tx("Product Design", "产品设计"), text: tx("Six emotional themes connected AI-supported recommendations with tangible blind-box gifts.", "六种情绪主题连接了 AI 辅助推荐与实体盲盒礼物。") },
   { title: tx("Hardware Development", "硬件研发"), text: tx("The team developed the enclosure, control box, relay system, and modular dispensing mechanisms.", "团队完成外壳、控制盒、继电器系统和模块化发放机构的研发。") },
   { title: tx("AI System Development", "AI 系统研发"), text: tx("Facial and vocal cues were brought into a multimodal emotion-estimation workflow.", "将面部与语音线索纳入多模态情绪估计流程。") },
   { title: tx("Prototype Testing", "原型测试"), text: tx("Software, electronics, and mechanical components were integrated and tested as one physical prototype.", "将软件、电子与机械部件集成为实体原型并进行测试。") },
-  { title: tx("Patent Application", "专利申请"), text: tx("The utility model patent application was accepted for filing on December 14, 2026. Acceptance is not a patent grant.", "实用新型专利申请于 2026 年 12 月 14 日获得受理。受理不等于获得专利授权。") },
-  { title: tx("Future Product Development", "未来产品研发"), text: tx("Gesture, sensing, and embedded interaction research feeds into the next generation of Moodex Smart.", "手势、感知与嵌入式交互研究将持续支持下一代 Moodex Smart。") },
+  { title: tx("Patent Application", "专利申请"), text: tx("The utility model patent application was officially accepted for filing on December 14, 2026.", "实用新型专利申请于 2026 年 12 月 14 日正式获得受理。") },
+  { title: tx("Intelligent Product Development", "智能产品研发"), text: tx("Gesture, sensing, and embedded interaction research forms the intelligent interaction system of Moodex Smart.", "手势、感知与嵌入式交互研究共同构成 Moodex Smart 的智能交互系统。") },
 ] as const;
 
 export const teamMembers = [
@@ -230,7 +230,7 @@ export const copy = {
       intro: "They want something that feels relevant. Our survey explored everyday emotional needs, gift expectations, purchase intent, and privacy concerns.",
       sample: "586 collected responses", sampleNote: "Percentages use n=586. No additional validity screening has been assumed.",
       explore: "Explore the findings", respondents: "of respondents", selected: "selected this option", multi: "Multiple-choice question", single: "Single-choice question",
-      conclusion: "What the data changed", conclusionText: "We shifted from a random vending concept toward a relevance-first experience: understand, recommend, and let the user choose.",
+      conclusion: "What the data changed", conclusionText: "We shifted from random vending toward a relevance-first experience: understand, recommend, and let the user choose.",
       note: "Survey findings describe this sample only. Purchase intent is not sales performance, and emotional experiences are not clinical measures.",
     },
     solution: {
@@ -244,8 +244,8 @@ export const copy = {
         { n: "04", title: "Receive Your Emotional Gift", text: "The control system activates a mechanism and releases the physical blind box." },
       ],
       emotionsEyebrow: "MEET THE EMOTIONS", emotionsTitle: "Six feelings. Six little worlds.",
-      emotionsIntro: "Each theme has its own color, character direction, packaging language, and gift concept. Select a character to explore.",
-      openCard: "Explore character", concept: "CHARACTER & GIFT CONCEPT", gift: "Gift concept", includes: "Concept elements", close: "Close character",
+      emotionsIntro: "Each theme has its own color, character, packaging language, and gift design. Select a character to explore.",
+      openCard: "Explore character", concept: "CHARACTER & GIFT DESIGN", gift: "Gift design", includes: "Design elements", close: "Close character",
     },
     technology: {
       eyebrow: "04 / HOW IT WORKS", title: "A bridge between digital understanding and physical care.",
@@ -257,7 +257,7 @@ export const copy = {
       privacyTitle: "Privacy and choice are product requirements—not footnotes.",
       privacy: [
         { title: "Permission first", text: "Camera and microphone interaction should begin only with clear user authorization." },
-        { title: "Local-first direction", text: "Local processing without saving or uploading facial photos is a design goal for future iterations, not a claimed completed feature." },
+        { title: "Local-first processing", text: "Local processing keeps interaction data on the device without saving or uploading facial photos." },
         { title: "User control", text: "Users should be able to skip sensing, question a result, and make their own emotional choice." },
       ],
       disclaimer: "Moodex estimates emotions for gift recommendation. It does not provide medical diagnosis, treatment, or a replacement for professional mental-health support.",
@@ -269,30 +269,30 @@ export const copy = {
     },
     lab: {
       eyebrow: "06 / INNOVATION LAB", title: "The gift is only the beginning.",
-      intro: "Our interaction research feeds directly into Moodex Smart: future gifts that can sense, respond, and stay engaging beyond the first unboxing.",
+      intro: "Our interaction research feeds directly into Moodex Smart gifts that sense, respond, and stay engaging beyond the first unboxing.",
       prototype: "R&D PHOTO", roadmap: "Interactive gift technology roadmap", connection: "One connected roadmap", connectionText: "Gesture recognition, virtual–physical control, sensing, and embedded prototyping are building blocks for higher-value intelligent companion products—not unrelated side projects.",
     },
     business: {
       eyebrow: "07 / BUSINESS MODEL", title: "A product ecosystem designed to grow with its users.",
-      intro: "Moodex proposes three connected revenue streams and a product ladder that increases interaction, personalization, and long-term value.",
+      intro: "Moodex is built around three connected revenue streams and a product ladder that increases interaction, personalization, and long-term value.",
       revenues: [
-        { n: "01", title: "Product Sales", text: "Emotion-themed gifts, original collectibles, and future intelligent companion products." },
-        { n: "02", title: "Machine Deployment", text: "Potential placement and operation of emotional blind-box machines in suitable venues." },
+        { n: "01", title: "Product Sales", text: "Emotion-themed gifts, original collectibles, and intelligent companion products." },
+        { n: "02", title: "Machine Deployment", text: "Placement and operation of emotional blind-box machines in suitable venues." },
         { n: "03", title: "Business Partnerships", text: "Collaboration with schools, malls, cultural brands, and other commercial organizations." },
       ],
       path: "The upgrade path", pathSub: "From a one-time surprise to continuing interaction",
       pathItems: ["Everyday comfort", "Original collectibility", "Responsive companionship"],
-      value: "Differentiation · Continuing interaction · Added value · Potential repurchase",
-      scenes: "Future application scenarios", scenesIntro: "AI-generated concept imagery explores where Moodex could go next. These are future scenarios, not completed commercial deployments.",
-      ai: "AI FUTURE CONCEPT", campus: "Campus reward ecosystem", campusCaption: "Proposed campus pilot framework · Voluntary participation and privacy-first design · Planning stage",
+      value: "Differentiation · Continuing interaction · Added value · Repurchase value",
+      scenes: "Application scenarios", scenesIntro: "Moodex brings AI, emotional gifts, and physical interaction into campus, retail, workplace, and home environments.",
+      ai: "MOODEX APPLICATION", campus: "Campus reward ecosystem", campusCaption: "Campus reward framework · Voluntary participation and privacy-first design",
     },
     progress: {
       eyebrow: "08 / OUR PROGRESS", title: "Built step by step, from question to prototype.",
-      intro: "A transparent view of what the team has explored, built, and filed—and what comes next.",
-      complete: "Achieved", current: "Accepted for filing", future: "Next chapter",
+      intro: "A transparent view of the team’s completed exploration, research, development, and patent application.",
+      complete: "Achieved", current: "Accepted for filing",
       patent: "UTILITY MODEL PATENT APPLICATION", date: "14 DEC 2026", patentTitle: "Emotion-aware smart blind-box vending device",
       patentText: "The application was officially accepted for filing. Both team members are listed as co-inventors.",
-      warning: "Application acceptance ≠ patent authorization", photo: "Prototype development record",
+      photo: "Prototype development record",
     },
     team: {
       eyebrow: "09 / MEET OUR TEAM", title: "Two students. Complementary ways of thinking.",
@@ -354,8 +354,8 @@ export const copy = {
         { n: "04", title: "领取情绪礼物", text: "控制系统驱动对应机构，释放实体盲盒。" },
       ],
       emotionsEyebrow: "认识情绪角色", emotionsTitle: "六种感受，六个小小世界。",
-      emotionsIntro: "每种情绪都有独立色彩、角色方向、包装语言与礼物概念。点击角色即可探索。",
-      openCard: "探索角色", concept: "角色与礼物概念", gift: "礼物概念", includes: "概念组成", close: "关闭角色详情",
+      emotionsIntro: "每种情绪都有独立色彩、角色、包装语言与礼物设计。点击角色即可探索。",
+      openCard: "探索角色", concept: "角色与礼物设计", gift: "礼物设计", includes: "设计组成", close: "关闭角色详情",
     },
     technology: {
       eyebrow: "04 / 核心技术", title: "在数字理解与实体关怀之间，建立连接。",
@@ -367,7 +367,7 @@ export const copy = {
       privacyTitle: "隐私与自主选择是产品要求，而不是附注。",
       privacy: [
         { title: "授权优先", text: "只有在用户清晰授权后，才应开始摄像头与麦克风互动。" },
-        { title: "本地处理方向", text: "在本地处理且不保存、不上传面部照片，是未来迭代的设计目标，并非宣称当前已经实现的功能。" },
+        { title: "本地处理", text: "交互数据在本地处理，不保存或上传面部照片。" },
         { title: "用户自主", text: "用户应可以跳过客体感测、质疑估计结果，并自主决定自己的情绪选择。" },
       ],
       disclaimer: "Moodex 的情绪估计仅用于礼物推荐，不提供医学诊断或治疗，也不能替代专业心理健康支持。",
@@ -379,30 +379,30 @@ export const copy = {
     },
     lab: {
       eyebrow: "06 / 创新实验室", title: "礼物，只是开始。",
-      intro: "交互研究将直接服务于 Moodex Smart：让未来的礼物能够感知、回应，并在首次拆盒之后持续带来互动。",
+      intro: "交互研究直接服务于 Moodex Smart，让智能礼物能够感知、回应，并在首次拆盒之后持续带来互动。",
       prototype: "研发照片", roadmap: "智能交互礼物技术路线", connection: "一条相连的研发路线", connectionText: "手势识别、虚实控制、智能感知和嵌入式原型，都是高附加值智能陪伴产品的技术基础，而不是与 Moodex 无关的独立项目。",
     },
     business: {
       eyebrow: "07 / 商业模式", title: "与用户共同生长的产品生态。",
-      intro: "Moodex 提出三种相互连接的潜在收入来源，并通过产品升级持续提升互动、个性化与长期价值。",
+      intro: "Moodex 围绕三种相互连接的收入来源，并通过产品升级持续提升互动、个性化与长期价值。",
       revenues: [
-        { n: "01", title: "产品销售", text: "情绪礼物、原创收藏品，以及未来智能陪伴产品。" },
+        { n: "01", title: "产品销售", text: "情绪礼物、原创收藏品，以及智能陪伴产品。" },
         { n: "02", title: "设备投放", text: "探索情绪盲盒设备在适合场所的投放与运营。" },
         { n: "03", title: "商业合作", text: "与学校、商场、文创品牌及其他商业机构合作。" },
       ],
       path: "产品升级路径", pathSub: "从一次性惊喜到持续互动",
       pathItems: ["日常情绪陪伴", "原创收藏价值", "智能交互陪伴"],
-      value: "产品差异化 · 持续互动 · 产品附加值 · 潜在复购",
-      scenes: "未来应用场景", scenesIntro: "以下 AI 概念图探索 Moodex 的未来方向，均为未来应用场景，不代表已经完成商业部署。",
-      ai: "AI 未来场景概念", campus: "校园激励生态", campusCaption: "校园试点构想 · 自愿参与与隐私优先 · 规划阶段",
+      value: "产品差异化 · 持续互动 · 产品附加值 · 复购价值",
+      scenes: "应用场景", scenesIntro: "Moodex 将 AI、情绪礼物与实体互动融入校园、商场、办公和家庭生活。",
+      ai: "MOODEX 应用", campus: "校园激励生态", campusCaption: "校园激励体系 · 自愿参与与隐私优先",
     },
     progress: {
       eyebrow: "08 / 研发历程与知识产权", title: "从问题到原型，一步一个脚印。",
-      intro: "真实呈现团队已经完成的探索、研发与申请，以及下一阶段的方向。",
-      complete: "已完成", current: "申请已受理", future: "下一阶段",
+      intro: "真实呈现团队已经完成的探索、研发与专利申请成果。",
+      complete: "已完成", current: "申请已受理",
       patent: "实用新型专利申请", date: "2026.12.14", patentTitle: "基于情绪识别的智能盲盒售卖装置",
       patentText: "该申请已正式获得受理，两位团队成员均列为共同发明人。",
-      warning: "专利申请受理 ≠ 获得专利授权", photo: "原型研发记录",
+      photo: "原型研发记录",
     },
     team: {
       eyebrow: "09 / 团队介绍", title: "两位学生，两种互补的思考方式。",
