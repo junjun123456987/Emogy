@@ -80,6 +80,7 @@ export function ResearchChart({ lang }: { lang: Language }) {
               })}
             </div>
             <p className="mt-7 border-l-2 pl-4 text-xs leading-6 text-navy/55" style={{ borderColor: data.color }}>{data.insight[lang]}</p>
+            <p className="mt-4 rounded-2xl bg-cream px-4 py-3 text-xs font-semibold leading-6 text-navy/70">{data.design[lang]}</p>
           </div>
         </motion.div>
       </AnimatePresence>
